@@ -63,7 +63,7 @@ Exploring modelling methods for developing interoperable and consistent digital 
 
 ## 📄 Publications
 
-### Published Papers
+### Accepted and Published Papers
 
 1. Zhang, W., Jiang, B., Fu, Y., Cheng, H., Hummel, M., Scotti, V., Hagel, N., Li, J., Grossmann, G., Stumptner, M., Hebig, R., Strüber, D., & Koziolek, A. (2027).  
    **Large Language Models in Model-Driven Engineering: A Systematic Mapping Study.**  
@@ -76,30 +76,34 @@ Exploring modelling methods for developing interoperable and consistent digital 
 3. Zhang, W., Jiang, B., Fu, Y., Koziolek, A., Hebig, R., & Strüber, D. (2026).  
    **Leveraging LLMs to Support Co-Evolution Between Definitions and Instances of Textual DSLs: A Systematic Evaluation.**  
    *Software and Systems Modeling*.
-
-4. Fu, Y., Zhang, W., Jiang, B., Cheng, H., Grossmann, G., Kaur, K., Selway, M., & Stumptner, M. (2026).  
+   
+4. Cheng, H., Kim, M., Jiang, B., Zhang, W., Fu, Y., Duy, T. V. T., Thanh, P. T. H., Khomh, F., Yoshioka, N., Ubayashi, N., & Washizaki, H.  
+   **Does Agent Configuration Matter? An Empirical Study of Process-Level Quality Adaptation in Multi-Agent Requirements Engineering.**  
+   Accepted by the *2026 International Conference on Product-Focused Software Process Improvement*.
+   
+5. Fu, Y., Zhang, W., Jiang, B., Cheng, H., Grossmann, G., Kaur, K., Selway, M., & Stumptner, M. (2026).  
    **Two-Level vs. Multi-Level Modelling: An Empirical Study of Cascading Maintenance Burden.**  
    *arXiv preprint arXiv:2606.24721*.  
    Accepted Registered Report at *ICSME*.
 
-5. Zhang, W., Jiang, B., Fu, Y., Cheng, H., Herb, M., & Koziolek, A. (2026).  
+6. Zhang, W., Jiang, B., Fu, Y., Cheng, H., Herb, M., & Koziolek, A. (2026).  
    **Domain-Driven Design in Practice: A Mining Study of Maintenance and Evolution in Open-Source Repositories.**  
    *arXiv preprint arXiv:2606.23984*.  
    Accepted Registered Report at *ICSME*.
 
-6. Fu, Y., Grossmann, G., Kaur, K., Selway, M., & Stumptner, M. (2025).  
+7. Fu, Y., Grossmann, G., Kaur, K., Selway, M., & Stumptner, M. (2025).  
    **Conflict Management for Multi-Level Models in Collaborative Modelling Environments.**  
    In *2025 ACM/IEEE International Conference on Model Driven Engineering Languages and Systems Companion (MODELS-C)*, pp. 502–511. IEEE.
 
-7. Fu, Y., Selway, M., Grossmann, G., Kaur, K., & Stumptner, M. (2024).  
+8. Fu, Y., Selway, M., Grossmann, G., Kaur, K., & Stumptner, M. (2024).  
    **Modelling a Warehouse with SLICER: A Contribution to the MULTI Warehouse Challenge.**  
    In *2024 ACM/IEEE International Conference on Model Driven Engineering Languages and Systems Companion (MODELS-C)*, pp. 828–837. ACM.
 
-8. Fu, Y., Grossmann, G., Kaur, K., Selway, M., & Stumptner, M. (2023).  
+9. Fu, Y., Grossmann, G., Kaur, K., Selway, M., & Stumptner, M. (2023).  
    **Towards the Integration of Multi-Level and Multi-View Modelling for Interoperability.**  
    In *2023 ACM/IEEE International Conference on Model Driven Engineering Languages and Systems Companion (MODELS-C)*, pp. 679–688. IEEE.
 
-9. Fu, Y., Grossmann, G., Kaur, K., Selway, M., & Stumptner, M. (2022).  
+10. Fu, Y., Grossmann, G., Kaur, K., Selway, M., & Stumptner, M. (2022).  
    **Multi-Level Risk Modelling for Interoperability of Risk Information.**  
    In *Proceedings of the 3rd International Conference on Innovative Intelligent Industrial Production and Logistics, Volume 1: EI2N*, pp. 242–249. SciTePress.
 
@@ -109,11 +113,7 @@ Exploring modelling methods for developing interoperable and consistent digital 
    **Can LLMs Learn and Apply Multi-Level Modelling Semantics? A First Empirical Study.**  
    Submitted to *Software and Systems Modeling*.
 
-2. Cheng, H., Kim, M., Jiang, B., Zhang, W., Fu, Y., Duy, T. V. T., Thanh, P. T. H., Khomh, F., Yoshioka, N., Ubayashi, N., & Washizaki, H.  
-   **Does Agent Configuration Matter? An Empirical Study of Process-Level Quality Adaptation in Multi-Agent Requirements Engineering.**  
-   Submitted to the *2026 International Conference on Product-Focused Software Process Improvement*.
-
-3. Jiang, B., Cheng, H., Fu, Y., Koziolek, A., Li, J., & Zhang, W.  
+2. Jiang, B., Cheng, H., Fu, Y., Koziolek, A., Li, J., & Zhang, W.  
    **Requirements After the First Edit: Mining Late Requirement Emergence and Rework in Real-World Coding-Agent Sessions.**  
    Submitted to *ACM Transactions on Software Engineering and Methodology*.
 
